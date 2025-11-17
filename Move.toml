@@ -1,0 +1,9 @@
+[package]
+name = "typed_acl"
+edition = "2024.beta"
+
+[dependencies]
+
+
+[addresses]
+typed_acl = "0x0"
